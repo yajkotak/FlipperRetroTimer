@@ -1,0 +1,9 @@
+fap_id: "retro_timer"
+fap_name: "Retro Timer"
+fap_version: "1.0.0"
+fap_category: "Utilities"
+fap_author: "Yaj Kotak"
+fap_description: "A friendly countdown timer app for Flipper Zero."
+fap_tags: ["timer","productivity","fun"]
+fap_icon_assets: "assets"
+fap_icon: "assets/logo.png"
